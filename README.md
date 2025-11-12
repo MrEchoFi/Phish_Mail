@@ -28,6 +28,14 @@
       cd Phish_Mail
       python3 mail.py -h
 
+# Video:
+[Screencast From 2025-11-12 05-01-32.webm](https://github.com/user-attachments/assets/86ffc91e-ddd1-4290-8f06-0eae28a3a2c8)
+
+
+# Photo:
+<img width="1920" height="1200" alt="Screenshot from 2025-11-12 06-06-52" src="https://github.com/user-attachments/assets/8c20cb52-e30f-4b07-bf75-55fa0bad92ff" />
+
+
 # Usage:
 
   <p> mail.py [-h] (--eml EML | --text TEXT | --stdin) [--json]
